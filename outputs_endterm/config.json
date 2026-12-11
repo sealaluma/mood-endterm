@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "variant": "with_p3",
+  "model_id": "microsoft/unixcoder-base",
+  "max_len": 256,
+  "k_grid": [1, 5, 10, 20],
+  "a_grid": [0.2, 0.4, 0.6, 0.8],
+  "batch": 500
+}

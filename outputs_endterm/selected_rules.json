@@ -1,0 +1,6 @@
+{
+  "k": 20,
+  "a": 0.8,
+  "tau": 0.541,
+  "note": "all values selected on the validation split; decision thresholds per model are in the notebook (cell 4-5)"
+}

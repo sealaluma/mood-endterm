@@ -1,0 +1,4 @@
+check,passed,detail
+functional validity,True,"neighbours come from train only, every test function predicted, probabilities in [0,1]"
+inference performance,True,retrieval 0.676 ms per function
+reproducibility,True,same seed -> same MLP predictions

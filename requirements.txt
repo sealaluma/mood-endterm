@@ -1,0 +1,7 @@
+# Google Colab default environment (Python 3.12), T4 GPU
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+transformers

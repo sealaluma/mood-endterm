@@ -1,0 +1,5 @@
+method,Accuracy,Precision,Recall,Macro F1,Missed (FN),dF1 p.p.,Missed-defect reduction %
+SVM (baseline),0.948,0.209,0.361,0.619,76,0.000,0.000
+MLP (new),0.962,0.191,0.143,0.572,102,-4.677,-34.211
+Fusion,0.938,0.179,0.387,0.606,73,-1.261,3.947
+Adaptive,0.944,0.203,0.387,0.619,73,-0.024,3.947

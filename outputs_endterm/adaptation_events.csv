@@ -1,0 +1,4 @@
+batch,trigger,previous_state,action,new_state,outcome
+0,similarity 0.682 vs tau 0.541,,switch to Fusion,Fusion,"batch macro F1: adaptive 0.651, baseline 0.632"
+2,similarity 0.522 vs tau 0.541,Fusion,switch to SVM (baseline),SVM (baseline),"batch macro F1: adaptive 0.538, baseline 0.538"
+7,similarity 0.687 vs tau 0.541,SVM (baseline),switch to Fusion,Fusion,"batch macro F1: adaptive 0.678, baseline 0.671"
