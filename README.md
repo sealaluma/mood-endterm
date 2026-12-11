@@ -54,5 +54,5 @@ without adaptation loses 1.3 p.p. of macro F1. The controller switched state thr
 | `outputs_endterm/config.json` | Experiment configuration (seed 42) |
 | `outputs_endterm/selected_rules.json` | k, a and tau selected on validation |
 | `outputs_endterm/results.csv`, `results.png` | Test metrics and plot |
-| `outputs_endterm/adaptation_events.csv` | Adaptation log: trigger → previous state → action → new state → outcome |
 | `outputs_endterm/model_tests.csv` | Functional validity, inference performance, reproducibility |
+| `outputs_endterm/adaptation_events.csv` | Adaptation log: trigger → previous state → action → new state → outcome |
