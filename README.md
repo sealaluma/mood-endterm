@@ -1,6 +1,7 @@
 # Group 4 — Endterm: Knowledge-enhanced vulnerability classification
 
 **Course:** Management of Organizational Data (Master's programme, SITE, Almaty) · Instructor: Seralina N.
+
 **Team:** Tsoy Yuliya (25MD0328), Suleimenova Amina (25MD0324), Bazargaliyeva Fatima (25MD0330)
 
 ## Idea
